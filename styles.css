@@ -1,0 +1,101 @@
+/* 1. Body Styling (Font Family & Custom Background Color) */
+body {
+    background-color: #f0f4f8; /* Light gray-blue background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean sans-serif */
+    margin: 0;
+    padding: 0;
+    color: #1a1a1a; /* Dark gray font color */
+}
+
+/* 2. Styling for DIV 1: Navigation */
+.nav-section {
+    background-color: #0561ec; /* BYU Navy Blue */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.nav-section a {
+    color: #ffffff; /* White Font Color Requirement */
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-section a:hover {
+    background-color: #004499; /* Lighter Blue on hover */
+}
+
+/* 3. Styling for DIV 2: Main Content */
+.main-content {
+    background-color: #ffffff; /* White background for the card */
+    width: 85%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #002255; /* Navy Font Color Requirement */
+    font-family: 'Cambria', Georgia, serif; /* Serfif for BYU feel */
+    text-align: center;
+    border-bottom: 2px solid #f0f4f8;
+    padding-bottom: 15px;
+}
+
+h2 {
+    color: #0062B8; /* BYU Royal Blue */
+    margin-top: 35px;
+}
+
+/* 4. Custom Image Styling */
+.byu-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+    border: 3px solid #002255; /* Navy Border */
+}
+
+/* 5. Anchor Link Styling */
+.anchor-link {
+    display: inline-block;
+    color: #0062B8; /* Royal Blue */
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #e6f0fa; /* Very Light Blue background */
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 1px solid #004a83;
+    margin-bottom: 10px;
+}
+
+.anchor-link:hover {
+    background-color: #c2dcf0;
+}
+
+/* 6. Styling for DIV 3: Tableau Data Section */
+.data-section {
+    background-color: #ffffff;
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.1);
+    border-left: 8px solid #fcfcfc; /* Thick Navy left border */
+}
+
+/* Styling for embedded elements */
+iframe {
+    display: block;
+    margin: 0 auto 20px auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
